@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Website Digital Marketing</title>
+  <style>
+    /* Reset and base */
+    body, h1, h2, h3, p, ul {
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      background: #f5f7fa;
+      color: #333;
+    }
+
+    a {
+      color: #007bff;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    header {
+      background-color: #222;
+      color: white;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    header .logo {
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+    }
+
+    nav ul li {
+      margin-left: 20px;
+    }
+
+    nav ul li a {
+      color: white;
+      font-weight: 600;
+      font-size: 16px;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1400&q=80') no-repeat center center/cover;
+      height: 80vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-align: center;
+      padding: 0 20px;
+      flex-direction: column;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+      text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.7);
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      max-width: 600px;
+      margin-bottom: 30px;
+      text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.6);
+    }
+
+    .hero .btn {
+      background-color: #ff7f50;
+      padding: 15px 30px;
+      border-radius: 30px;
+      font-weight: 700;
+      font-size: 1.1rem;
+      border: none;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      color: white;
+    }
+
+    .hero .btn:hover {
+      background-color: #ff6347;
+    }
+
+    /* Services Section */
+    .services {
+      max-width: 1100px;
+      margin: 50px auto;
+      padding: 0 20px;
+    }
+
+    .services h2 {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 2.5rem;
+      color: #222;
+    }
+
+    .service-cards {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .service-card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      flex: 1 1 30%;
+      min-width: 280px;
+      padding: 20px;
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-10px);
+    }
+
+    .service-card h3 {
+      margin-bottom: 15px;
+      color: #ff7f50;
+      font-size: 1.5rem;
+    }
+
+    .service-card p {
+      font-size: 1rem;
+      color: #555;
+      line-height: 1.4;
+    }
+
+    /* Testimonials */
+    .testimonials {
+      background: #ff7f50;
+      color: white;
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    .testimonials h2 {
+      margin-bottom: 30px;
+      font-size: 2.5rem;
+    }
+
+    .testimonial {
+      max-width: 600px;
+      margin: 0 auto 20px auto;
+      font-style: italic;
+      font-size: 1.2rem;
+      line-height: 1.5;
+    }
+
+    .testimonial-author {
+      margin-top: 10px;
+      font-weight: 700;
+      font-size: 1rem;
+      text-transform: uppercase;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #222;
+      color: #eee;
+      text-align: center;
+      padding: 20px 0;
+      font-size: 0.9rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .service-cards {
+        flex-direction: column;
+      }
+
+      .service-card {
+        flex: 1 1 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="logo">DigitalPro</div>
+    <nav>
+      <ul>
+        <li><a href="#services">Layanan</a></li>
+        <li><a href="#testimonials">Testimoni</a></li>
+        <li><a href="#contact">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Solusi Digital Marketing untuk Bisnis Anda</h1>
+    <p>Tingkatkan penjualan dan branding dengan strategi digital marketing yang efektif dan modern.</p>
+    <button class="btn" onclick="window.location.href='#contact';">Hubungi Kami</button>
+  </section>
+
+  <section id="services" class="services">
+    <h2>Layanan Kami</h2>
+    <div class="service-cards">
+      <div class="service-card">
+        <h3>SEO (Optimasi Mesin Pencari)</h3>
+        <p>Meningkatkan peringkat website Anda di Google untuk mendatangkan traffic organik berkualitas.</p>
+      </div>
+      <div class="service-card">
+        <h3>Social Media Marketing</h3>
+        <p>Membangun dan mengelola brand Anda di media sosial untuk meningkatkan engagement dan pelanggan.</p>
+      </div>
+      <div class="service-card">
+        <h3>PPC Advertising</h3>
+        <p>Strategi iklan berbayar yang tepat sasaran untuk mendatangkan konversi maksimal dengan biaya efisien.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="testimonials" class="testimonials">
+    <h2>Testimoni Klien</h2>
+    <div class="testimonial">
+      "DigitalPro membantu bisnis kami berkembang pesat dengan pendekatan marketing yang sangat strategis dan
+      terukur."
+      <div class="testimonial-author">- Budi Santoso, CEO TokoKita</div>
+    </div>
+    <div class="testimonial">
+      "Layanan yang cepat dan hasil nyata. Penjualan kami meningkat hingga 50% berkat kampanye iklan mereka."
+      <div class="testimonial-author">- Sari Dewi, Pemilik MieLezat</div>
+    </div>
+  </section>
+
+  <section id="contact" class="services">
+    <h2>Kontak Kami</h2>
+    <p style="text-align:center; max-width:600px; margin: 0 auto 20px auto;">
+      Ingin tahu lebih lanjut? Hubungi kami melalui email di <a href="mailto:info@digitalpro.com">info@digitalpro.com</a> atau
+      telepon di <a href="tel:+6281234567890">+62 812-3456-7890</a>
+    </p>
+  </section>
+
+  <footer>
+    &copy; 2024 DigitalPro. Semua hak cipta dilindungi.
+  </footer>
+</body>
+
+</html>
